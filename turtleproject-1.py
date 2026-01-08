@@ -3,9 +3,26 @@ turtle.Screen().bgcolor("lightblue")
 turtle.Screen().setup(width=300, height=400)
 polygon = turtle.Turtle()
 polygon.color("black")
-num_sides = 6
-side_length = 70
-angle = 360 / num_sides
-for _ in range(num_sides):
-    polygon.forward(side_length)
-    polygon.right(angle)
+polygon.forward(100)
+
+polygon.left(120)
+polygon.forward(100)
+
+polygon.left(120)
+polygon.forward(100)
+
+polygon.penup()
+polygon.right(150)
+polygon.forward(50)
+
+polygon.pendown()
+polygon.right(90)
+polygon.forward(100)
+
+polygon.right(120)
+polygon.forward(100)
+
+polygon.right(120)
+polygon.forward(100)
+
+turtle.done()
